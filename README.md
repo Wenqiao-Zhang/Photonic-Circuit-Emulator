@@ -107,59 +107,69 @@ If -ADD-MY-MIRRORS flag is provided, mirrors are included during simulation; oth
 
 1. Basic usage
 
+```
 python3 run.py
+```
 
 
 2. Run the full circuit
 
+```
 python3 run.py -RUN-MY-CIRCUIT
+```
 
 
 3. Include mirrors
 
+```
 python3 run.py -RUN-MY-MIRRORS
-
+```
 
 
 ### Input Format Summary
 
 1. Board size
 
+```
 <width> <height>
+```
 
 2. Emitter
 
+```
 <symbol A–J> <x> <y>
+```
 
 3. Receiver
 
+```
 <symbol R0–R9> <x> <y>
+```
 
 4. Mirror
 
+```
 </ or \ or > or ^> <x> <y>
+```
 
 
 5. Terminate input with:
 
+```
 END EMITTERS
 END RECEIVERS
 END MIRRORS
+```
 
 
 ### Example Board Output
+```
 +------------------+
-
 |                  |
-
 |        B         |
-
 |    A        0    |
-
 |                  |
-
 |        1         |
-
 |                  |
-
 +------------------+
+```
